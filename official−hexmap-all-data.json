@@ -1,7 +1,7 @@
 {
   "format": "hexmap-combined-v1",
   "schemaVersion": 2,
-  "exportedAt": "2026-11-30T03:15:55.113Z",
+  "exportedAt": "2026-11-30T10:55:50.846Z",
   "cassettes": {
     "weapons": [
       {
@@ -2986,10 +2986,10 @@
       },
       {
         "id": "WP-mx2ohhpi-hbyqssc",
-        "name": "垂直ミサイルランチャー",
+        "name": "スマート垂直ミサイル",
         "aliases": [],
         "data": {
-          "name": "垂直ミサイルランチャー",
+          "name": "スマート垂直ミサイル",
           "type": "射撃",
           "attribute": "物理",
           "shape": "all",
@@ -3028,10 +3028,10 @@
       },
       {
         "id": "WP-mx2otzl1-s1qxioh",
-        "name": "左腕部ガトリング砲",
+        "name": "●左腕部ガトリング砲",
         "aliases": [],
         "data": {
-          "name": "左腕部ガトリング砲",
+          "name": "●左腕部ガトリング砲",
           "type": "射撃",
           "attribute": "物理",
           "shape": "fan",
@@ -3045,7 +3045,7 @@
             3
           ],
           "damage": "3D6+5",
-          "notes": "命中時に「足止め」を付与。",
+          "notes": "命中時に「足止め」を付与。\n速攻(●)1ラウンド1回までAP消費無しで使用可能。",
           "ammo": null,
           "shots": [
             {
@@ -3065,6 +3065,55 @@
             "notes": "",
             "source": "",
             "date": "2026-11-30T03:09:19.891Z"
+          },
+          {
+            "machine": "編集前の記録",
+            "name": "左腕部ガトリング砲",
+            "notes": "命中時に「足止め」を付与。",
+            "source": "",
+            "date": "2026-11-30T10:38:57.557Z"
+          }
+        ]
+      },
+      {
+        "id": "WP-mx34vj0i-mmhf7d0",
+        "name": "ビーム・スマートガン",
+        "aliases": [],
+        "data": {
+          "name": "ビーム・スマートガン",
+          "type": "射撃",
+          "attribute": "光学",
+          "shape": "front",
+          "min": 2,
+          "max": 6,
+          "en": 30,
+          "normal": [
+            3
+          ],
+          "lock": [
+            5
+          ],
+          "damage": "4D10+5",
+          "notes": "",
+          "ammo": null,
+          "shots": [
+            {
+              "normal": 3,
+              "lock": 5
+            }
+          ],
+          "passLow": false,
+          "fixedDamageBonus": 0,
+          "extraDamageDice": "",
+          "conditions": []
+        },
+        "sources": [
+          {
+            "machine": "編集前の記録",
+            "name": "",
+            "notes": "",
+            "source": "",
+            "date": "2026-11-30T10:37:55.346Z"
           }
         ]
       }
@@ -8485,19 +8534,23 @@
       "weapons": [
         {
           "cassetteId": "WP-mwdh4wjg-nt0lf4a",
+          "equipLabel": "",
           "name": "ダブルバレル・ロングレンジライフル"
         },
         {
           "cassetteId": "WP-mwdh4wjg-zp4tjya",
+          "equipLabel": "",
           "name": "ミドルレンジ・リボルバーカノン"
         },
         {
           "cassetteId": "WP-mwdh4wjg-29sz09o",
+          "equipLabel": "",
           "name": "ショルダーブルーム"
         },
         {
           "cassetteId": "WP-mwdh4wjg-19gar97",
-          "name": "ショートビームカービン"
+          "equipLabel": "",
+          "name": "●ショートビームカービン"
         }
       ],
       "shields": [],
@@ -8505,19 +8558,22 @@
       "skills": [
         {
           "cassetteId": "SK-mwdh4wjh-il0emls",
+          "equipLabel": "",
           "name": "ランディング・ギア"
         },
         {
           "cassetteId": "SK-mwdh4wjh-q5u95b5",
-          "name": "狩人の眼光",
-          "equipLabel": "狩人の眼光"
+          "equipLabel": "狩人の眼光",
+          "name": "狩人の眼光"
         },
         {
           "cassetteId": "SK-mwdh4wjh-5ldedly",
+          "equipLabel": "",
           "name": "紙一重"
         },
         {
           "cassetteId": "SK-mwdh4wjh-xtvtxl5",
+          "equipLabel": "",
           "name": "スナイピングポイント"
         }
       ],
@@ -9067,14 +9123,14 @@
           "name": "シールドクロー"
         },
         {
-          "cassetteId": "WP-mx2ofbai-wqc7fad",
+          "cassetteId": "WP-mx34vj0i-mmhf7d0",
           "equipLabel": "",
-          "name": "大出力ビームキャノン"
+          "name": "ビーム・スマートガン"
         },
         {
           "cassetteId": "WP-mx2otzl1-s1qxioh",
           "equipLabel": "",
-          "name": "左腕部ガトリング砲"
+          "name": "●左腕部ガトリング砲"
         },
         {
           "cassetteId": "WP-mx2ohhpi-hbyqssc",
