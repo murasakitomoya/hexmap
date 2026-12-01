@@ -1,7 +1,7 @@
 {
   "format": "hexmap-combined-v1",
   "schemaVersion": 2,
-  "exportedAt": "2026-12-01T11:43:28.601Z",
+  "exportedAt": "2026-12-01T16:02:56.711Z",
   "cassettes": {
     "weapons": [
       {
@@ -4099,7 +4099,7 @@
           "mode": {
             "start": 0,
             "upkeep": 0,
-            "enabled": false,
+            "enabled": true,
             "recoilEnabled": false,
             "recoilStats": {},
             "recoilMulti": {
@@ -4185,9 +4185,9 @@
             "selfOtherText": ""
           },
           "duration": {
-            "enabled": false,
+            "enabled": true,
             "timed": false,
-            "manual": false,
+            "manual": true,
             "round": 1,
             "boundary": "start"
           }
@@ -8115,7 +8115,7 @@
       "name": "グレイテストサザビー",
       "pilot": "バーラ",
       "hp": 100,
-      "en": 400,
+      "en": 300,
       "ap": 3,
       "forms": [
         {
@@ -8129,12 +8129,12 @@
           "ap": 3,
           "notes": "任意での変形は不可。",
           "stats": {
-            "格闘": 1,
-            "射撃": 1,
+            "格闘": 3,
+            "射撃": 3,
             "回避": 3,
             "感覚": 5,
-            "物理装甲": 2,
-            "光学装甲": 2
+            "物理装甲": 0,
+            "光学装甲": 0
           }
         },
         {
@@ -8148,22 +8148,22 @@
           "ap": 3,
           "notes": "形態の遡行は不可。",
           "stats": {
-            "格闘": 1,
-            "射撃": 1,
+            "格闘": 4,
+            "射撃": 0,
             "回避": 5,
             "感覚": 5,
-            "物理装甲": 1,
-            "光学装甲": 1
+            "物理装甲": 0,
+            "光学装甲": 0
           }
         }
       ],
       "stats": {
-        "格闘": 1,
-        "射撃": 1,
+        "格闘": 3,
+        "射撃": 3,
         "回避": 3,
         "感覚": 5,
-        "物理装甲": 2,
-        "光学装甲": 2
+        "物理装甲": 0,
+        "光学装甲": 0
       },
       "weapons": [
         {
@@ -8291,19 +8291,9 @@
           "name": "サイコ・レゾナンス"
         },
         {
-          "cassetteId": "SK-mwh4cazn-xuvep0j",
-          "equipLabel": "",
-          "name": "ハロ・ユニット(三菱自動車製)"
-        },
-        {
-          "cassetteId": "SK-mwoht3j0-9jp4ur0",
-          "equipLabel": "",
-          "name": "プロペラントタンク(グレイテストサザビー)"
-        },
-        {
           "cassetteId": "SK-mwohhl6m-7jptpxf",
           "equipLabel": "",
-          "name": "脱出機構(グレイテストサザビー)"
+          "name": "脱出機能(グレイテストサザビー)"
         }
       ],
       "tokens": [],
@@ -9039,8 +9029,8 @@
       "shields": [
         {
           "name": "シールド(XiC)",
-          "physical": 50,
-          "optical": 50,
+          "physical": 25,
+          "optical": 25,
           "penalty": 0,
           "maxUses": 3,
           "largeShield": true,
