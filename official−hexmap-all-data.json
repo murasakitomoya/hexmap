@@ -1,7 +1,7 @@
 {
   "format": "hexmap-combined-v1",
   "schemaVersion": 2,
-  "exportedAt": "2026-11-30T10:55:50.846Z",
+  "exportedAt": "2026-12-01T11:43:28.601Z",
   "cassettes": {
     "weapons": [
       {
@@ -2997,18 +2997,18 @@
           "max": 5,
           "en": 30,
           "normal": [
-            0
+            3
           ],
           "lock": [
-            0
+            6
           ],
           "damage": "6D6+5",
           "notes": "",
           "ammo": 10,
           "shots": [
             {
-              "normal": 0,
-              "lock": 0
+              "normal": 3,
+              "lock": 6
             }
           ],
           "passLow": true,
